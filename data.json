@@ -1,6 +1,12 @@
 {
-  "app_name": "ATS Elite",
-  "version": "1.0",
-  "message": "منظام النخبة ATS يعمل بنجاح"
+  "app_status": "online",
+  "version": "1.0.5",
+  "update_note": "تم إضافة قسم صانع التطبيقات بنجاح",
+  "news_bar": "أهلاً بك في نظام النخبة ATS - نسخة 2026",
+  "features": [
+    {"name": "حماية الحسابات", "status": "active"},
+    {"name": "صانع APK", "status": "beta"},
+    {"name": "تشفير الملفات", "status": "active"}
+  ],
+  "alert_message": "تحذير: لا تشارك كود الوصول الخاص بك مع أحد!"
 }
-
